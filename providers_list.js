@@ -6,7 +6,7 @@ export const DEFAULT_ORDER = ['ollama', 'hackclub', 'anthropic', 'groq', 'openro
 export const MODELS = {
     hackclub:   ['openai/gpt-6-luna'],
     groq:       ['openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'qwen/qwen3.6-27b'],
-    openrouter: ['openrouter/free'],
+    openrouter: ['qwen/qwen4-max:free'],
     gemini:     ['gemini-2.5-flash', 'gemini-2.5-flash-lite'],
     anthropic:  ['claude-haiku-5-5'],
 
