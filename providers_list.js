@@ -4,7 +4,7 @@ export const DEFAULT_ORDER = ['ollama', 'hackclub', 'anthropic', 'groq', 'openro
 
 // Models used by each provider (tried from first to last).
 export const MODELS = {
-    hackclub:   ['deepseek/deepseek-v4.1-flash-1017'],
+    hackclub:   ['openai/gpt-6-luna'],
     groq:       ['openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'qwen/qwen3.6-27b'],
     openrouter: ['openrouter/free'],
     gemini:     ['gemini-2.5-flash', 'gemini-2.5-flash-lite'],
